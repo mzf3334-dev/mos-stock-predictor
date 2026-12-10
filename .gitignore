@@ -25,9 +25,10 @@
 *.[Aa][Rr][Ww]
 !**/images/**
 
-# Ignore Markdown documentation other than README files.
+# Ignore Markdown except README files and files under an md directory.
 *.[Mm][Dd]
 ![Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
+!**/md/**/*.[Mm][Dd]
 
 # Ignore Windows executables everywhere.
 *.[Ee][Xx][Ee]
