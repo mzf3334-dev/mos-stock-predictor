@@ -1,0 +1,33 @@
+# Ignore image files unless they are inside an images directory.
+*.[Pp][Nn][Gg]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Jj][Ff][Ii][Ff]
+*.[Gg][Ii][Ff]
+*.[Aa][Pp][Nn][Gg]
+*.[Ss][Vv][Gg]
+*.[Ss][Vv][Gg][Zz]
+*.[Ww][Ee][Bb][Pp]
+*.[Bb][Mm][Pp]
+*.[Ii][Cc][Oo]
+*.[Tt][Ii][Ff]
+*.[Tt][Ii][Ff][Ff]
+*.[Aa][Vv][Ii][Ff]
+*.[Hh][Ee][Ii][Cc]
+*.[Hh][Ee][Ii][Ff]
+*.[Tt][Gg][Aa]
+*.[Pp][Ss][Dd]
+*.[Dd][Nn][Gg]
+*.[Rr][Aa][Ww]
+*.[Cc][Rr]2
+*.[Cc][Rr]3
+*.[Nn][Ee][Ff]
+*.[Aa][Rr][Ww]
+!**/images/**
+
+# Ignore Markdown documentation other than README files.
+*.[Mm][Dd]
+![Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
+
+# Ignore Windows executables everywhere.
+*.[Ee][Xx][Ee]
